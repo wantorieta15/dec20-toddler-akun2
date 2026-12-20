@@ -1,4 +1,8 @@
-"""Sharing is caring: a toddler turns the house rule back on the parent."""
+"""Sharing is caring: a toddler turns the house rule back on the parent.
+
+Revision note: half my peas for half your cookie — the barter stays
+symmetrical so the toddler logic lands on first read.
+"""
 
 import os
 
